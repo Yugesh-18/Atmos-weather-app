@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atmos Weather</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app weather-clear" id="app">
+    <div class="loader" id="loader" aria-hidden="true"><span></span></div>
+    <header class="header">
+      <div class="logo">☼ Atmos</div>
+      <form class="search" id="searchForm" novalidate>
+        <label class="sr-only" for="cityInput">Search city</label>
+        <input id="cityInput" type="search" placeholder="Search city" autocomplete="off" />
+        <button type="submit" aria-label="Search">⌕</button>
+      </form>
+      <div class="actions">
+        <button id="locationBtn" type="button" aria-label="Current location">⌖</button>
+        <button id="refreshBtn" type="button" aria-label="Refresh">↻</button>
+        <button id="unitBtn" type="button" aria-label="Toggle unit">°C</button>
+        <button id="themeBtn" type="button" aria-label="Toggle theme">☾</button>
+      </div>
+    </header>
+    <main class="container">
+      <p class="error" id="errorMessage" role="alert"></p>
+      <section class="recent glass"><h2>Recent Searches</h2><div id="recentSearches" class="chips"></div></section>
+      <section class="hero glass fade" id="hero">
+        <div><p id="dateText" class="eyebrow">Today</p><h1><span id="cityName">Loading</span> <small id="countryName"></small></h1><p id="conditionText" class="condition">Finding your weather...</p><div class="sun"><span>Sunrise <b id="sunrise">--:--</b></span><span>Sunset <b id="sunset">--:--</b></span></div></div>
+        <div class="tempBox"><img id="weatherIcon" alt="" /><strong id="temperature">--°</strong><p>Feels like <span id="feelsLike">--°</span></p></div>
+      </section>
+      <section class="details">
+        <article class="glass"><span>💧</span><p>Humidity</p><b id="humidity">--%</b></article>
+        <article class="glass"><span>↗</span><p>Wind</p><b id="wind">--</b></article>
+        <article class="glass"><span>◌</span><p>Pressure</p><b id="pressure">-- hPa</b></article>
+        <article class="glass"><span>◉</span><p>Visibility</p><b id="visibility">-- km</b></article>
+        <article class="glass"><span>≈</span><p>Feels Like</p><b id="feelsLikeCard">--°</b></article>
+        <article class="glass"><span>AQ</span><p>Air Quality</p><b id="aqi">--</b><em id="aqiStatus">Waiting</em></article>
+      </section>
+      <section class="air glass"><div class="sectionTitle"><h2>Air Quality</h2><p id="aqiDescription">PM readings update with each city.</p></div><div class="airGrid"><div><p>PM2.5</p><b id="pm25">-- µg/m³</b></div><div><p>PM10</p><b id="pm10">-- µg/m³</b></div></div></section>
+      <section class="forecast"><h2>5-Day Forecast</h2><div id="forecastList" class="forecastList"></div></section>
+    </main>
+    <footer><span>Weather data by OpenWeatherMap</span><span>Developed by N.Yugesh</span></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
