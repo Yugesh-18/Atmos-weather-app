@@ -40,10 +40,11 @@ A modern, responsive weather application inspired by Apple Weather, built using 
 ```
 Atmos-Weather-App/
 │
-├── index.html
-├── style.css
-├── script.js
 ├── README.md
+├── index.html
+├── script.js
+├── style.css
+
 ```
 
 ---
@@ -91,9 +92,11 @@ const API_KEY = "YOUR_API_KEY";
 
 ```
 assets/
-   screenshots/
-      desktop.png
-      mobile.png
+   Screenshot 2026-06-28 134337
+   Screenshot 2026-06-28 134411
+   Screenshot 2026-06-28 134516
+   Screenshot 2026-06-28 134536
+
 ```
 
 ---
@@ -121,9 +124,3 @@ Contributions are welcome.
 5. Create a Pull Request
 
 ---
-
-## 👨‍💻 Developer
-
-**N. Yugesh**
-
-GitHub: https://github.com/Yugesh-18
